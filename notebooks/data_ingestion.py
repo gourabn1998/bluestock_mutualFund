@@ -6,7 +6,7 @@ import pandas as pd
 # 1. for aum_by_fund dataset : the data type of date column is incorrect. It should be date_time data type.
 # 2. for category_inflows dataset : the data type of month column is incorrect. It should be date_time data type.
 # 3. for industry_folio_count dataset : the data type of month column is incorrect. It should be date_time data type.
-# 4. for monthly_sip inflow dataset : the data type of month column is incorrect. It should be date_time data type. This column (yoy_growth_pct) has 4 null value.
+# 4. for monthly_sip inflow dataset : the data type of month column is incorrect. It should be date_time data type. This column (yoy_growth_pct) has 12 null value.
 # 5. nav_history dataset : the data type of date column is incorrect. It should be date_time data type.       
 # 6. port_folio_holding dataset : the data type of portfolio_ column is incorrect. It should be date_time data type.
 # 7. benchmark_indices dataset : the data type of date column is incorrect. It should be date_time data type.
